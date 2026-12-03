@@ -67,7 +67,7 @@
   .pagenav-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:12px 24px;flex-wrap:wrap;}
   .pagenav-logo{width:30px;height:30px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:13px;flex-shrink:0;}
   .pagenav-title{font-weight:700;font-size:14px;margin-right:14px;white-space:nowrap;}
-  .pagenav a.tab{font-size:13.5px;font-weight:600;color:var(--text-muted);text-decoration:none;padding:7px 14px;border-radius:20px;transition:background .15s,color .15s;}
+  .pagenav a.tab{font-size:13px;font-weight:600;color:var(--text-muted);text-decoration:none;padding:7px 10px;border-radius:20px;transition:background .15s,color .15s;}
   .pagenav a.tab:hover{background:var(--surface-alt);color:var(--text);}
   .pagenav a.tab.t1:hover,.pagenav a.tab.t1.active{background:var(--live-bg);color:var(--live);}
   .pagenav a.tab.t2:hover,.pagenav a.tab.t2.active{background:var(--expensive-bg);color:var(--expensive);}
@@ -188,14 +188,15 @@
 <nav class="pagenav">
   <div class="pagenav-inner">
     <div class="pagenav-logo">IN</div>
-    <div class="pagenav-title">Обзор по ГЕО · Ноябрь 2026</div>
+    <div class="pagenav-title">ГЕО · Ноябрь 2026</div>
     <a class="tab t2" href="#china">1. Китай</a>
     <a class="tab t1" href="#turkey">2. Турция</a>
     <a class="tab t4" href="#kz">3. Казахстан</a>
     <a class="tab t3" href="#uz">4. Узбекистан</a>
-    <a class="tab t1" href="#ru">5. РФ low risk</a>
-    <a class="tab t4" href="#ru-direct">6. РФ агрегаторы</a>
-    <a class="tab t2" href="#ru-oct">7. РФ OCT (HR)</a>
+    <a class="tab t1" href="#br">5. Бразилия</a>
+    <a class="tab t1" href="#ru">6. РФ low risk</a>
+    <a class="tab t4" href="#ru-direct">7. РФ агрегаторы</a>
+    <a class="tab t2" href="#ru-oct">8. РФ OCT (HR)</a>
   </div>
 </nav>
 
@@ -211,6 +212,7 @@
       <a href="#turkey">Турция →</a>
       <a href="#kz">Казахстан →</a>
       <a href="#uz">Узбекистан →</a>
+      <a href="#br">Бразилия →</a>
       <a href="#ru">РФ low risk →</a>
       <a href="#ru-direct">РФ прямые агрегаторы →</a>
       <a href="#ru-oct">РФ OCT high risk →</a>
@@ -492,10 +494,70 @@
   </div>
 </section>
 
+<!-- BRAZIL -->
+<section class="slide" id="br">
+  <div class="slide-inner">
+    <div class="slide-eyebrow">Страница 5</div>
+    <div class="slide-title">Бразилия — PIX</div>
+    <div class="slide-sub">Payin и payout через PIX. Первый канал запущен 13 ноября, ещё три — в начале декабря. Баланс у всех — в фиате (BRL).</div>
+
+    <div class="chip-group-label">Статус направления</div>
+    <div class="chip-row" style="margin-bottom:22px;">
+      <span class="chip live">HighHelp — с 13.11</span>
+      <span class="chip future">Nata TheLocal — с 01.12</span>
+      <span class="chip future">Infipay — с 02.12</span>
+      <span class="chip future">AlchemyPay — с 03.12</span>
+      <span class="chip">Баланс: фиат BRL</span>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Провайдеров / каналов</div><div class="value">4 / 5</div><div class="sub">у HighHelp — PIX и PIX P2P</div></div>
+      <div class="kpi"><div class="label">Лучшая ставка payin</div><div class="value">2.5%</div><div class="sub">Nata TheLocal · Infipay · AlchemyPay</div></div>
+      <div class="kpi"><div class="label">Лучшая ставка payout</div><div class="value">1.3%</div><div class="sub">AlchemyPay</div></div>
+      <div class="kpi"><div class="label">Макс. чек</div><div class="value">50,000 <span class="unit">BRL</span></div><div class="sub">Infipay, AlchemyPay</div></div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:0;">
+      <table>
+        <thead><tr><th>Канал</th><th>Старт</th><th>Payin</th><th>Лимиты payin, BRL</th><th>Payout</th><th>Лимиты payout, BRL</th><th>Сэттл</th><th>Курс</th><th>Payin вкруг</th></tr></thead>
+        <tbody>
+          <tr><td><strong>HighHelp</strong><br><span style="font-size:12px;color:var(--text-muted)">PIX</span></td><td><span class="tag live">13.11</span></td><td>2.7%</td><td>20 – 5,000</td><td>2.7%</td><td>20 – 10,000</td><td>T+0 · 1%</td><td>Binance P2P +0.5–2%</td><td><strong>≈ 4.2 – 5.7%</strong></td></tr>
+          <tr><td><strong>HighHelp</strong><br><span style="font-size:12px;color:var(--text-muted)">PIX P2P</span></td><td><span class="tag live">13.11</span></td><td>3.3%</td><td>20 – 5,000</td><td>2.0%</td><td>20 – 10,000</td><td>T+0 · 1%</td><td>Bybit P2P +0.5–2%<br><span style="font-size:12px;color:var(--text-muted)">BRL/USDT, ср. линии 3–10</span></td><td><strong>≈ 4.8 – 6.3%</strong></td></tr>
+          <tr><td><strong>Nata TheLocal</strong><br><span style="font-size:12px;color:var(--text-muted)">PIX · конверсия от 80%</span></td><td><span class="tag future">01.12</span></td><td>2.5% / 4.0%</td><td>10 – 15,000</td><td>2.5%</td><td>10 – 15,000</td><td>T+1 · 0%</td><td>Binance P2P +1.5%</td><td><strong>≈ 4% / 5.5%</strong></td></tr>
+          <tr><td><strong>Infipay</strong><br><span style="font-size:12px;color:var(--text-muted)">PIX</span></td><td><span class="tag future">02.12</span></td><td>2.5%</td><td>10 – 50,000</td><td>1.5%</td><td>10 – 50,000</td><td>T+0 · 1%</td><td>Binance P2P</td><td><strong>3.5% + курс</strong></td></tr>
+          <tr><td><strong>AlchemyPay</strong><br><span style="font-size:12px;color:var(--text-muted)">PIX · конверсия 90%</span></td><td><span class="tag future">03.12</span></td><td>2.5%</td><td>10 – 50,000</td><td>1.3%</td><td>10 – 50,000</td><td>T+0 · 0%</td><td>Binance P2P</td><td><strong>2.5% + курс</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cols2" style="margin-top:24px;">
+      <div class="panel">
+        <h3>Payin — стоимость вкруг</h3>
+        <div class="bar-row"><div class="bar-label"><span class="name">AlchemyPay</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">2.5% + курс</span></div><div class="bar-track"><div class="bar-fill live" style="width:40%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">Infipay</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">3.5% + курс</span></div><div class="bar-track"><div class="bar-fill live" style="width:56%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">Nata TheLocal</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">≈ 4%</span></div><div class="bar-track"><div class="bar-fill future" style="width:63%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">HighHelp PIX</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">≈ 4.2 – 5.7%</span></div><div class="bar-track"><div class="bar-fill idle" style="width:90%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">HighHelp PIX P2P</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">≈ 4.8 – 6.3%</span></div><div class="bar-track"><div class="bar-fill expensive" style="width:100%"></div></div></div>
+        <div class="story">Вкруг = <strong>ставка payin + settlement fee + наценка к курсу</strong>. У Infipay и AlchemyPay наценка к Binance P2P в оффере не указана — их стоимость вкруг будет выше на неё.</div>
+      </div>
+
+      <div class="panel">
+        <h3>Payout — ставка</h3>
+        <div class="bar-row"><div class="bar-label"><span class="name">AlchemyPay</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">1.3%</span></div><div class="bar-track"><div class="bar-fill live" style="width:48%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">Infipay</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">1.5%</span></div><div class="bar-track"><div class="bar-fill live" style="width:56%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">HighHelp PIX P2P</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">2.0%</span></div><div class="bar-track"><div class="bar-fill future" style="width:74%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">Nata TheLocal</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">2.5%</span></div><div class="bar-track"><div class="bar-fill idle" style="width:93%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">HighHelp PIX</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">2.7%</span></div><div class="bar-track"><div class="bar-fill expensive" style="width:100%"></div></div></div>
+        <div class="story"><strong>Infipay и AlchemyPay</strong> — самые дешёвые и по payin, и по payout, и держат чеки <strong>до 50,000 BRL</strong> против 5,000 на payin у HighHelp.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- RU LOW RISK -->
 <section class="slide" id="ru">
   <div class="slide-inner">
-    <div class="slide-eyebrow">Страница 5</div>
+    <div class="slide-eyebrow">Страница 6</div>
     <div class="slide-title">РФ — локальный рынок, low risk</div>
     <div class="slide-sub">НСПК QR под low risk трафик. Ноябрь 2026 — каналы, стоимость вкруг и лимиты.</div>
 
@@ -547,7 +609,7 @@
 <!-- RU DIRECT AGGREGATORS -->
 <section class="slide" id="ru-direct">
   <div class="slide-inner">
-    <div class="slide-eyebrow">Страница 6</div>
+    <div class="slide-eyebrow">Страница 7</div>
     <div class="slide-title">РФ — новые прямые агрегаторы</div>
     <div class="slide-sub">Low risk. Заходим к агрегаторам напрямую от CrossMoney, с прохождением комплаенса. Ноябрь 2026 — воронка и статус.</div>
 
@@ -601,7 +663,7 @@
 <!-- RU OCT HIGH RISK -->
 <section class="slide" id="ru-oct">
   <div class="slide-inner">
-    <div class="slide-eyebrow">Страница 7</div>
+    <div class="slide-eyebrow">Страница 8</div>
     <div class="slide-title">РФ — OCT-выплаты, high risk</div>
     <div class="slide-sub">Выплаты на карты РФ под high risk трафик. Ноябрь 2026 — текущий канал и новые решения.</div>
 

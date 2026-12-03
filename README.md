@@ -14,6 +14,7 @@
 | Турция | ГЕО на паузе, каскад окт–ноя сохранён — обороты 0000 |
 | Казахстан (трансгран) | Каскад L1 Finzo · L2 KazEx · L3 Asterium — стоимость и лимиты |
 | Узбекистан (локал) | DracoPay + Pipay — каналы, стоимость, лимиты |
+| Бразилия (PIX) | HighHelp с 13.11; Nata TheLocal, Infipay, AlchemyPay — старт 1–3.12 |
 | РФ low risk | НСПК QR: Tanos, HighHelp, 2Layer; Ecom / эквайринг — уточнить |
 | РФ прямые агрегаторы (через CrossMoney) | RelyOn — условия; YourPayment, InstantPay — комплаенс; воронка 10 → 3 |
 | РФ OCT-выплаты (high risk) | Работают 2layer, Paylonium; RV-AXIS, StradaPay в настройке |
