@@ -15,6 +15,7 @@
 | Казахстан (трансгран) | Каскад L1 Finzo · L2 KazEx · L3 Asterium — стоимость и лимиты |
 | Узбекистан (локал) | DracoPay + Pipay — каналы, стоимость, лимиты |
 | РФ low risk | НСПК QR: Tanos, HighHelp, 2Layer; Ecom / эквайринг — уточнить |
+| РФ прямые агрегаторы (через CrossMoney) | RelyOn — условия; YourPayment, InstantPay — комплаенс; воронка 10 → 3 |
 | РФ OCT-выплаты (high risk) | Работают 2layer, Paylonium; RV-AXIS, StradaPay в настройке |
 
 ## Использование
