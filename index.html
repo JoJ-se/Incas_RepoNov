@@ -494,19 +494,61 @@
   <div class="slide-inner">
     <div class="slide-eyebrow">Страница 5</div>
     <div class="slide-title">РФ — локальный рынок, low risk</div>
-    <div class="slide-sub">НСПК QR & Ecom и эквайринг по картам. Ноябрь 2026.</div>
+    <div class="slide-sub">НСПК QR под low risk трафик. Ноябрь 2026 — каналы, стоимость вкруг и лимиты.</div>
+
+    <div class="chip-group-label">Статус направления</div>
+    <div class="chip-row" style="margin-bottom:22px;">
+      <span class="chip live">НСПК QR — 3 канала</span>
+      <span class="chip">Low risk</span>
+      <span class="chip">Баланс фиатный, конвертация на сэттле</span>
+      <span class="chip pending">Ecom и эквайринг по картам — статус уточнить</span>
+    </div>
 
     <div class="kpi-grid">
       <div class="kpi"><div class="label">Оборот, ноябрь — Payin (in)</div><div class="value">0000 <span class="unit">₽</span></div><div class="sub">≈ 0000 USDT</div></div>
+      <div class="kpi"><div class="label">Лучшая ставка — Tanos</div><div class="value">1.5%</div><div class="sub">+ Rapira +0% · 100 – 300,000 ₽</div></div>
+      <div class="kpi"><div class="label">QR в сентябре</div><div class="value">2.4%</div><div class="sub">текущий канал тогда, низкая конверсия</div></div>
+      <div class="kpi"><div class="label">Снижение ставки</div><div class="value">−0.9 п.п.</div><div class="sub">2.4% → 1.5%</div></div>
     </div>
 
-    <div class="placeholder-box">
-      <h3>НСПК QR, Ecom и эквайринг — ноябрь</h3>
-      <p>Данные за ноябрь добавим следующим шагом.</p>
-      <ul class="needed-list">
-        <li>Вышел ли новый канал НСПК QR 1.5% и Ecom 3.5%</li>
-        <li>Конверсия, проверка URL мерчантов и выпуск терминалов</li>
-        <li>Статус эквайринга по картам (e-com)</li>
+    <div class="table-wrap" style="margin-top:0;">
+      <table>
+        <thead><tr><th>Канал</th><th>Метод</th><th>Ставка</th><th>Лимиты, ₽</th><th>Сэттл и курс</th><th>Вкруг</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Tanos</strong></td><td>НСПК QR</td><td>1.5%</td><td>100 – 300,000</td><td>USDT, Rapira +0%</td><td><strong>1.5% + спред Rapira к ЦБ</strong></td></tr>
+          <tr><td><strong>HighHelp</strong></td><td>НСПК QR</td><td>3%</td><td>100 – 15,000</td><td>USDT, ЦБ +1%</td><td><strong>≈ 4%</strong></td></tr>
+          <tr><td><strong>2Layer</strong><br><span style="font-size:12px;color:var(--text-muted)">тариф 1</span></td><td>НСПК QR</td><td>4.16%</td><td>1,000 – 150,000</td><td>USDT, Rapira чистая</td><td><strong>4.16% + спред Rapira к ЦБ</strong></td></tr>
+          <tr><td><strong>2Layer</strong><br><span style="font-size:12px;color:var(--text-muted)">тариф 2</span></td><td>НСПК QR</td><td>9%</td><td>1,000 – 300,000</td><td>USDT, Rapira чистая</td><td><strong>9% + спред Rapira к ЦБ</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cols2" style="margin-top:24px;">
+      <div class="panel">
+        <h3>Ставка по каналам</h3>
+        <div class="bar-row"><div class="bar-label"><span class="name">Tanos</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">1.5%</span></div><div class="bar-track"><div class="bar-fill live" style="width:17%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">HighHelp</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">3% (≈ 4% вкруг)</span></div><div class="bar-track"><div class="bar-fill future" style="width:44%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">2Layer — тариф 1</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">4.16%</span></div><div class="bar-track"><div class="bar-fill idle" style="width:46%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">2Layer — тариф 2</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">9%</span></div><div class="bar-track"><div class="bar-fill expensive" style="width:100%"></div></div></div>
+        <div class="story">Все каналы держат <strong>фиатный баланс</strong> и конвертируют в USDT <strong>в момент сэттла</strong>. HighHelp считает от курса ЦБ (+1%), Tanos и 2Layer — от Rapira без наценки, поэтому их стоимость вкруг = ставка + разница Rapira и ЦБ.</div>
+      </div>
+
+      <div class="panel">
+        <h3>Покрытие по чеку</h3>
+        <div class="bar-row"><div class="bar-label"><span class="name">100 – 999 ₽</span><span class="tag live">Tanos · HighHelp</span></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">1,000 – 15,000 ₽</span><span class="tag pending">Tanos · HighHelp · 2Layer</span></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">15,001 – 150,000 ₽</span><span class="tag future">Tanos · 2Layer (тариф 1 и 2)</span></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">150,001 – 300,000 ₽</span><span class="tag idle">Tanos · 2Layer (тариф 2, 9%)</span></div></div>
+        <div class="story"><strong>Tanos</strong> закрывает весь диапазон 100 – 300,000 ₽ по самой низкой ставке. На чеках свыше 150,000 резерв только у 2Layer по <strong>9%</strong>; HighHelp работает только на мелких чеках до 15,000.</div>
+      </div>
+    </div>
+
+    <div class="finding" style="margin-top:24px;">
+      <div class="flabel">Что важно</div>
+      <ul>
+        <li>Ставка по НСПК QR снизилась с <strong>2.4%</strong> в сентябре до <strong>1.5%</strong> у Tanos.</li>
+        <li>Резерв за Tanos заметно дороже: HighHelp ≈ 4% (только до 15,000), 2Layer — 4.16%, а на крупных чеках 9%.</li>
+        <li>Ecom и эквайринг по картам — статус на ноябрь уточнить.</li>
       </ul>
     </div>
   </div>
