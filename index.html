@@ -111,6 +111,7 @@
   .bar-label{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;margin-bottom:5px;}
   .bar-label .name{font-weight:650;}
   .bar-label .tag{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;margin-left:6px;}
+  td .tag{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;}
   .tag.live{color:var(--live);background:var(--live-bg);}
   .tag.idle{color:var(--idle);background:var(--idle-bg);}
   .tag.pending{color:var(--pending);background:var(--pending-bg);}
@@ -495,7 +496,7 @@
 
     <div class="chip-group-label">Статус направления</div>
     <div class="chip-row" style="margin-bottom:22px;">
-      <span class="chip live">OCT: 2layer работает</span>
+      <span class="chip live">OCT: 2layer работает — 2.2%</span>
       <span class="chip pending">2 новых OCT-решения в настройке</span>
       <span class="chip">Настройка каскада OCT — на паузе до согласования</span>
     </div>
@@ -503,6 +504,7 @@
     <div class="kpi-grid">
       <div class="kpi"><div class="label">Оборот, ноябрь — Payin (in)</div><div class="value">0000 <span class="unit">₽</span></div><div class="sub">≈ 0000 USDT</div></div>
       <div class="kpi"><div class="label">Оборот, ноябрь — OCT (out)</div><div class="value">0000 <span class="unit">₽</span></div><div class="sub">≈ 0000 USDT</div></div>
+      <div class="kpi"><div class="label">OCT сейчас — 2layer</div><div class="value">2.2%</div><div class="sub">курс ЦБ · только gaming</div></div>
       <div class="kpi"><div class="label">Новые OCT-решения</div><div class="value">1.8%</div><div class="sub">Paylonium и RV-AXIS, пополнение USDT по курсу Rapira</div></div>
     </div>
 
@@ -516,18 +518,14 @@
       </ul>
     </div>
 
-    <div class="panel">
-      <h3>OCT-выплаты — текущий канал</h3>
-      <div class="bar-row"><div class="bar-label"><span class="name">2layer <span class="tag live">основной канал</span></span></div></div>
-      <div class="story">Выплаты OCT идут в основном через <strong>2layer</strong>; пополнение — <strong>по курсу ЦБ</strong>. Все фиатные балансы мерчантов — в рублях; часть мерчантов работает на <strong>неттинге</strong> — не пополняют баланс выплат, а переносят рубли с баланса payin.</div>
-    </div>
 
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Новое решение</th><th>Ставка</th><th>Пополнение</th><th>Лимиты, ₽</th><th>Финализация</th><th>Режим работы</th><th>Ограничения</th></tr></thead>
+        <thead><tr><th>Канал</th><th>Статус</th><th>Ставка</th><th>Пополнение</th><th>Лимиты, ₽</th><th>Финализация</th><th>Режим работы</th><th>Ограничения</th></tr></thead>
         <tbody>
-          <tr><td><strong>Paylonium</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT · МИР, Visa, MC · MCC 6538, 6536</span></td><td>1.8%</td><td>USDT, курс Rapira<br><span style="font-size:12px;color:var(--text-muted)">пн–пт, в выходные — при наличии лимитов</span></td><td>5,000 – 100,000</td><td>10–20 мин</td><td>будни 7–23, выходные 8–23<br><span style="font-size:12px;color:var(--text-muted)">API и ЛК</span></td><td>все банки, кроме ПСБ · 1 транзакция в сутки и 15 в месяц на получателя</td></tr>
-          <tr><td><strong>RV-AXIS</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT · МЕТАЛЛ (FAST)</span></td><td>1.8%</td><td>USDT, курс Rapira Green</td><td>5,000 – 250,000</td><td>≈ 5 мин</td><td>ежедневно 08:00 – 01:00 МСК</td><td>—</td></tr>
+          <tr><td><strong>2layer</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT Instant, банк · только gaming</span></td><td><span class="tag live">работает</span></td><td>2.2%</td><td>курс ЦБ<br><span style="font-size:12px;color:var(--text-muted)">часть мерчантов — неттинг с баланса payin</span></td><td>100 – 300,000</td><td>≈ 3 мин</td><td>24/7</td><td>только gaming</td></tr>
+          <tr><td><strong>Paylonium</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT · МИР, Visa, MC · MCC 6538, 6536</span></td><td><span class="tag pending">в настройке</span></td><td>1.8%</td><td>USDT, курс Rapira<br><span style="font-size:12px;color:var(--text-muted)">пн–пт, в выходные — при наличии лимитов</span></td><td>5,000 – 100,000</td><td>10–20 мин</td><td>будни 7–23, выходные 8–23<br><span style="font-size:12px;color:var(--text-muted)">API и ЛК</span></td><td>все банки, кроме ПСБ · 1 транзакция в сутки и 15 в месяц на получателя</td></tr>
+          <tr><td><strong>RV-AXIS</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT · МЕТАЛЛ (FAST)</span></td><td><span class="tag pending">в настройке</span></td><td>1.8%</td><td>USDT, курс Rapira Green</td><td>5,000 – 250,000</td><td>≈ 5 мин</td><td>ежедневно 08:00 – 01:00 МСК</td><td>—</td></tr>
         </tbody>
       </table>
     </div>
@@ -538,7 +536,8 @@
         <li>Оба решения <strong>в настройке</strong>; настройку каскада OCT ставим <strong>на паузу до согласования</strong>.</li>
         <li>При одинаковой ставке <strong>1.8%</strong> RV-AXIS быстрее (≈ 5 мин против 10–20), с более широким лимитом (до 250,000 против 100,000) и работает ежедневно до 01:00.</li>
         <li>У Paylonium жёсткие лимиты на получателя — <strong>1 транзакция в сутки и 15 в месяц</strong>, ПСБ не поддерживается.</li>
-        <li>Оба пополняются в USDT по курсу Rapira — для сравнения с 2layer нужна сверка с курсом ЦБ, по которому пополняется 2layer.</li>
+        <li>По ставке новые решения на <strong>0.4 п.п. дешевле 2layer</strong> (1.8% против 2.2%), но пополняются в USDT по курсу Rapira, а 2layer — по курсу ЦБ: итоговую стоимость вкруг нужно сравнивать с учётом разницы Rapira и ЦБ.</li>
+        <li><strong>2layer</strong> остаётся самым гибким: от 100 ₽, до 300,000, ≈ 3 мин, 24/7 — но <strong>только gaming</strong>.</li>
       </ul>
     </div>
   </div>
