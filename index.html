@@ -367,7 +367,7 @@
     <div class="kpi-grid">
       <div class="kpi"><div class="label">Каналов в каскаде</div><div class="value">3</div><div class="sub">L1 Finzo · L2 KazEx · L3 Asterium</div></div>
       <div class="kpi"><div class="label">Стоимость вкруг — L1 Finzo</div><div class="value">≈ 9%</div><div class="sub">6% комиссия + XE +3%</div></div>
-      <div class="kpi"><div class="label">Стоимость вкруг — L2 KazEx</div><div class="value">≈ 9.5%</div><div class="sub">4.5% комиссия + XE +5%</div></div>
+      <div class="kpi"><div class="label">Стоимость вкруг — L2 KazEx</div><div class="value">&gt; 9.5%</div><div class="sub">база 4.5% + XE +5% и ревшара 50/50 с наценки сверху</div></div>
       <div class="kpi"><div class="label">Стоимость вкруг — L3 Asterium</div><div class="value">≈ 14%</div><div class="sub">9% комиссия + XE +5% + 5 USDT за сэттл</div></div>
     </div>
 
@@ -376,7 +376,7 @@
         <thead><tr><th>Линия</th><th>Канал</th><th>Комиссия payin</th><th>Курс</th><th>Вкруг</th><th>Лимиты, KZT</th><th>Направления</th><th>Сэттл</th></tr></thead>
         <tbody>
           <tr><td><strong>L1</strong></td><td><strong>Finzo</strong><br><span style="font-size:12px;color:var(--text-muted)">конверсия 64–71%</span></td><td>6%</td><td>XE +3%</td><td><strong>≈ 9%</strong></td><td>1,000 – 500,000</td><td>Кыргызстан, Армения, Грузия, Вьетнам, Филиппины, Индонезия, Европа</td><td>USDT, T+1</td></tr>
-          <tr><td><strong>L2</strong></td><td><strong>KazEx</strong><br><span style="font-size:12px;color:var(--text-muted)">через Kaspi Bank</span></td><td>4.5%</td><td>XE +5%</td><td><strong>≈ 9.5%</strong></td><td>5,000 – 1,000,000</td><td>Грузия, Узбекистан, Вьетнам, Кыргызстан, Индонезия</td><td>USDT, T+1</td></tr>
+          <tr><td><strong>L2</strong></td><td><strong>KazEx</strong><br><span style="font-size:12px;color:var(--text-muted)">через Kaspi Bank</span></td><td>4.5%</td><td>XE +5%</td><td><strong>&gt; 9.5%</strong><br><span style="font-size:12px;color:var(--text-muted)">база + 50% наценки сверху (ревшара)</span></td><td>5,000 – 1,000,000</td><td>Грузия, Узбекистан, Вьетнам, Кыргызстан, Индонезия</td><td>USDT, T+1</td></tr>
           <tr><td><strong>L3</strong></td><td><strong>Asterium</strong><br><span style="font-size:12px;color:var(--text-muted)">через Kaspi Bank</span></td><td>9%</td><td>XE +5%</td><td><strong>≈ 14%</strong><br><span style="font-size:12px;color:var(--text-muted)">+ 5 USDT фикс. за сэттл</span></td><td>20,000 – 300,000</td><td>Узбекистан</td><td>USDT, T+1</td></tr>
         </tbody>
       </table>
@@ -386,9 +386,9 @@
       <div class="panel">
         <h3>Стоимость вкруг по линиям</h3>
         <div class="bar-row"><div class="bar-label"><span class="name">L1 · Finzo</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">≈ 9%</span></div><div class="bar-track"><div class="bar-fill live" style="width:60%"></div></div></div>
-        <div class="bar-row"><div class="bar-label"><span class="name">L2 · KazEx</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">≈ 9.5%</span></div><div class="bar-track"><div class="bar-fill future" style="width:63%"></div></div></div>
+        <div class="bar-row"><div class="bar-label"><span class="name">L2 · KazEx <span class="tag idle">ревшара 50/50</span></span><span class="val" style="font-size:12.5px;color:var(--text-muted)">&gt; 9.5%</span></div><div class="bar-track"><div class="bar-fill future" style="width:63%;border-right:3px dashed var(--idle);"></div></div></div>
         <div class="bar-row"><div class="bar-label"><span class="name">L3 · Asterium</span><span class="val" style="font-size:12.5px;color:var(--text-muted)">≈ 14% + 5 USDT</span></div><div class="bar-track"><div class="bar-fill expensive" style="width:93%"></div></div></div>
-        <div class="story">Стоимость вкруг = <strong>комиссия payin + наценка к курсу XE</strong> (приближённо, сложением). Finzo и KazEx почти равны по стоимости: у Finzo выше комиссия, у KazEx — наценка на курс. <strong>Asterium</strong> заметно дороже — резервная линия.</div>
+        <div class="story">Стоимость вкруг = <strong>комиссия payin + наценка к курсу XE</strong> (приближённо, сложением). У <strong>KazEx</strong> база ниже Finzo по комиссии, но работает <strong>ревшара 50/50</strong>: всё, что мы продаём мерчанту сверху базы (и по комиссии, и по курсу), делим с каналом пополам — поэтому фактическая стоимость KazEx вкруг <strong>выше 9.5%</strong> и растёт с нашей наценкой. <strong>Asterium</strong> заметно дороже — резервная линия.</div>
       </div>
 
       <div class="panel">
@@ -406,7 +406,7 @@
       <div class="flabel">Заметки по каналам</div>
       <ul>
         <li><strong>Asterium</strong> — с 12.10.2026 канал забирает отдел WW. В себесе указаны две ставки: 8% для агрегаторов и 9% для прямых мерчантов (курс XE +5%).</li>
-        <li><strong>KazEx</strong> — нужно проверить, есть ли парсер.</li>
+        <li><strong>KazEx</strong> — модель: базовая ставка (4.5% + XE +5%) плюс <strong>ревшара 50/50</strong> с канала на всю наценку сверху базы — и по комиссии, и по курсу. Нужно проверить, есть ли парсер.</li>
         <li>Все три канала — только <strong>payin</strong>. Finzo и KazEx — режим 24/7, интеграция API (H2H).</li>
       </ul>
     </div>
