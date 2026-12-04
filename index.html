@@ -338,8 +338,10 @@
       <div class="finding todo" style="margin-top:0;">
         <div class="flabel">Что делаем в декабре</div>
         <ul>
-        <li>Каскад из 3 линий — в работе.</li>
-        <li><strong>KazEx</strong> — проверить парсер.</li>
+        <li><strong>KazEx</strong> — проверить парсер и выставить ставки продажи мерчантам с учётом <strong>ревшары 50/50</strong>, чтобы зафиксировать маржу на второй линии.</li>
+        <li><strong>Finzo</strong> — следить за конверсией (по офферу 64–71%): при просадке переводить трафик на KazEx.</li>
+        <li>Закрыть дыры в резерве: чеки <strong>до 5,000 KZT</strong> держит только Finzo, <strong>свыше 500,000</strong> — только KazEx; искать канал под эти диапазоны.</li>
+        <li>Держать долю <strong>Asterium</strong> (≈ 14% вкруг) минимальной — только как резерв.</li>
         </ul>
       </div>
     </div>
@@ -381,7 +383,10 @@
       <div class="finding todo" style="margin-top:0;">
         <div class="flabel">Что делаем в декабре</div>
         <ul>
-        <li>Каскад в работе, <strong>без изменений</strong>.</li>
+        <li>Найти канал под <strong>Betting FTD</strong> — сейчас не покрыт (Pipay берёт только вторичный трафик).</li>
+        <li>Найти резерв для <strong>Forex FTD</strong> и <strong>Casino</strong> — сейчас только DracoPay.</li>
+        <li>Сверить фактический курс <strong>DracoPay</strong> на сэттле с XE: если спред выше ~1.25%, Pipay на Forex дешевле — от этого зависит приоритет в каскаде.</li>
+        <li>Payout — только DracoPay OCT 1%: найти резервный канал; следить за чарджбэками на Casino (100% + $30).</li>
         </ul>
       </div>
     </div>
@@ -424,8 +429,10 @@
       <div class="finding todo" style="margin-top:0;">
         <div class="flabel">Что делаем в декабре</div>
         <ul>
-        <li>Старт новых каналов: TheLocal — <strong>01.12</strong>, Infipay — <strong>02.12</strong>, AlchemyPay — <strong>03.12</strong>.</li>
-        <li>Каскад из 5 каналов — в работе.</li>
+        <li>Выстроить каскад: первая линия — <strong>AlchemyPay</strong> и <strong>Infipay</strong> (2.5%, чек до 50,000 BRL), далее TheLocal; HighHelp — резерв.</li>
+        <li>Payout перевести на <strong>AlchemyPay 1.3%</strong> и <strong>Infipay 1.5%</strong> вместо HighHelp (2.0–2.7%).</li>
+        <li>Получить наценку к Binance P2P у Infipay и AlchemyPay, чтобы посчитать стоимость вкруг; уточнить две ставки payin у TheLocal.</li>
+        <li>Следить за конверсией новых каналов в первые недели (TheLocal от 80%, AlchemyPay 90%).</li>
         </ul>
       </div>
     </div>
@@ -466,7 +473,9 @@
       <div class="finding todo" style="margin-top:0;">
         <div class="flabel">Что делаем в декабре</div>
         <ul>
-        <li>Каскад из 3 каналов — в работе.</li>
+        <li><strong>Tanos 1.5%</strong> — первая линия; следить за конверсией (у прежнего QR-канала она была низкой).</li>
+        <li>Найти резерв для чеков <strong>150,001 – 300,000 ₽</strong> — сейчас их закрывает только Tanos.</li>
+        <li>Сверить курс Rapira с ЦБ на сэттлах Tanos и 2Layer — чтобы видеть реальную стоимость вкруг.</li>
         </ul>
       </div>
     </div>
@@ -509,7 +518,9 @@
       <div class="finding todo" style="margin-top:0;">
         <div class="flabel">Что делаем в декабре</div>
         <ul>
-        <li><strong>YourPayment</strong> и <strong>InstantPay</strong> — завершить комплаенс и получить ставки.</li>
+        <li><strong>RelyOn</strong> — согласовать метод и лимиты, начать интеграцию и тестовые транзакции.</li>
+        <li><strong>YourPayment</strong> и <strong>InstantPay</strong> — завершить комплаенс, получить ставки и сравнить с RelyOn (≈ 3.7% вкруг).</li>
+        <li>Пополнить воронку: 7 из 10 отказали по ставкам — искать агрегаторов с целевой ставкой не выше RelyOn.</li>
         </ul>
       </div>
     </div>
@@ -552,7 +563,11 @@
       <div class="finding todo" style="margin-top:0;">
         <div class="flabel">Что делаем в декабре</div>
         <ul>
-        <li><strong>RV-AXIS</strong> и <strong>StradaPay</strong> — настройка; настройка каскада — <strong>на паузе до согласования</strong>.</li>
+        <li>Согласовать каскад и снять паузу с настройки.</li>
+        <li>Порядок каскада: решения по <strong>1.8%</strong> (Paylonium, RV-AXIS, StradaPay) — первая линия, <strong>2layer 2.2%</strong> — резерв для gaming.</li>
+        <li>Запустить <strong>RV-AXIS</strong> и <strong>StradaPay</strong> после согласования, провести тестовые выплаты.</li>
+        <li>Сверить курс Rapira с ЦБ: подтвердить, что 1.8% с пополнением по Rapira дешевле 2layer по ЦБ вкруг.</li>
+        <li>Учитывать лимит <strong>Paylonium</strong> на получателя (1 в сутки, 15 в месяц) — повторных получателей вести через RV-AXIS и StradaPay.</li>
         </ul>
       </div>
     </div>
