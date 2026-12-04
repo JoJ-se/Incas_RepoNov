@@ -621,7 +621,8 @@
     <div class="chip-group-label">Статус направления</div>
     <div class="chip-row" style="margin-bottom:22px;">
       <span class="chip live">Работают: 2layer 2.2% · Paylonium 1.8%</span>
-      <span class="chip pending">В настройке: RV-AXIS · StradaPay</span>
+      <span class="chip pending">В настройке: RV-AXIS</span>
+      <span class="chip live">Настроен: StradaPay</span>
       <span class="chip">Настройка каскада OCT — на паузе до согласования</span>
     </div>
 
@@ -629,7 +630,7 @@
       <div class="kpi"><div class="label">Оборот, ноябрь — OCT (out)</div><div class="value">0000 <span class="unit">₽</span></div><div class="sub">≈ 0000 USDT</div></div>
       <div class="kpi"><div class="label">OCT — 2layer</div><div class="value">2.2%</div><div class="sub">курс ЦБ · только gaming</div></div>
       <div class="kpi"><div class="label">OCT — Paylonium (новый)</div><div class="value">1.8%</div><div class="sub">работает · пополнение USDT по курсу Rapira</div></div>
-      <div class="kpi"><div class="label">В настройке</div><div class="value">2</div><div class="sub">RV-AXIS 1.8% · StradaPay 1.8%</div></div>
+      <div class="kpi"><div class="label">В настройке</div><div class="value">1</div><div class="sub">RV-AXIS 1.8% · StradaPay 1.8% — настроен</div></div>
     </div>
 
     <div class="table-wrap" style="margin-top:0;">
@@ -639,7 +640,7 @@
           <tr><td><strong>2layer</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT Instant, банк · только gaming</span></td><td><span class="tag live">работает</span></td><td>2.2%</td><td>курс ЦБ<br><span style="font-size:12px;color:var(--text-muted)">часть мерчантов — неттинг с баланса payin</span></td><td>100 – 300,000</td><td>≈ 3 мин</td><td>24/7</td><td>только gaming</td></tr>
           <tr><td><strong>Paylonium</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT · МИР, Visa, MC · MCC 6538, 6536</span></td><td><span class="tag live">работает</span></td><td>1.8%</td><td>USDT, курс Rapira<br><span style="font-size:12px;color:var(--text-muted)">пн–пт, в выходные — при наличии лимитов</span></td><td>5,000 – 100,000</td><td>10–20 мин</td><td>будни 7–23, выходные 8–23<br><span style="font-size:12px;color:var(--text-muted)">API и ЛК</span></td><td>все банки, кроме ПСБ · 1 транзакция в сутки и 15 в месяц на получателя</td></tr>
           <tr><td><strong>RV-AXIS</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT · МЕТАЛЛ (FAST)</span></td><td><span class="tag pending">в настройке</span></td><td>1.8%</td><td>USDT, курс Rapira Green</td><td>5,000 – 250,000</td><td>≈ 5 мин</td><td>ежедневно 08:00 – 01:00 МСК</td><td>—</td></tr>
-          <tr><td><strong>StradaPay</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT по номеру карты · МИР, Visa, MC · дескриптор PROM MET, MCC 4829</span></td><td><span class="tag pending">в настройке</span></td><td>1.8%</td><td>USDT, курс Rapira Green</td><td>5,000 – 250,000</td><td>≈ 20 мин<br><span style="font-size:12px;color:var(--text-muted)">макс. до 60 мин</span></td><td>09:00 – 21:00 МСК</td><td>все банки</td></tr>
+          <tr><td><strong>StradaPay</strong><br><span style="font-size:12px;color:var(--text-muted)">OCT по номеру карты · МИР, Visa, MC · дескриптор PROM MET, MCC 4829</span></td><td><span class="tag live">настроен</span></td><td>1.8%</td><td>USDT, курс Rapira Green</td><td>5,000 – 250,000</td><td>≈ 20 мин<br><span style="font-size:12px;color:var(--text-muted)">макс. до 60 мин</span></td><td>09:00 – 21:00 МСК</td><td>все банки</td></tr>
         </tbody>
       </table>
     </div>
@@ -647,7 +648,7 @@
     <div class="finding" style="margin-top:24px;">
       <div class="flabel">OCT — что дальше</div>
       <ul>
-        <li>Работают <strong>2layer</strong> и <strong>Paylonium</strong>; <strong>RV-AXIS</strong> и <strong>StradaPay</strong> — в настройке. Настройку каскада OCT ставим <strong>на паузу до согласования</strong>.</li>
+        <li>Работают <strong>2layer</strong> и <strong>Paylonium</strong>; <strong>StradaPay</strong> — настроен; <strong>RV-AXIS</strong> — в настройке. Настройку каскада OCT ставим <strong>на паузу до согласования</strong>.</li>
         <li>У трёх новых решений одинаковая ставка <strong>1.8%</strong> и пополнение по курсу Rapira. <strong>RV-AXIS</strong> — самый быстрый (≈ 5 мин) и работает дольше всех (08:00 – 01:00). <strong>StradaPay</strong> — тот же лимит до 250,000 и все банки, но медленнее (≈ 20 мин, до 60) и только 09:00 – 21:00. <strong>Paylonium</strong> — до 100,000, 10–20 мин.</li>
         <li>У Paylonium жёсткие лимиты на получателя — <strong>1 транзакция в сутки и 15 в месяц</strong>, ПСБ не поддерживается.</li>
         <li>По ставке Paylonium, RV-AXIS и StradaPay на <strong>0.4 п.п. дешевле 2layer</strong> (1.8% против 2.2%), но пополняются в USDT по курсу Rapira, а 2layer — по курсу ЦБ: итоговую стоимость вкруг нужно сравнивать с учётом разницы Rapira и ЦБ.</li>
